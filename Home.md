@@ -1,0 +1,1 @@
+![IMAGE](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Fr%C3%BChlingsallee_Tulpenbl%C3%BCte_2010_%281%29.jpg/1200px-Fr%C3%BChlingsallee_Tulpenbl%C3%BCte_2010_%281%29.jpg)Welcome to the spring wiki!
