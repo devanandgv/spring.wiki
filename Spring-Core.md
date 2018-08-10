@@ -4,4 +4,7 @@
  **Advantages**
    * Decouples the execution of a task from implementation.
    * Increases modularity of the application
-   * Makes testing easier
+   * Makes testing easier  
+**Implementation**
+   * Dependency Injection
+   * Service Locator
