@@ -14,3 +14,13 @@
 14. Auto-wiring modes
 15. Bean inheritance
 16. Abstract beans
+17. What is a method injection 
+18. Disadvantages of method injection
+19. What is arbitrary method replacement
+20. What are the different bean scopes available in spring
+21. What are different types of Injecting Prototype Beans into a Singleton Instance in Spring ?
+https://www.baeldung.com/spring-inject-prototype-bean-into-singleton
+22. What are spring bean life cycle
+23. What are different ways to provide life cycle call backs
+24. Default-init-method and default-destroy method
+25 In which order life cycle methods are executed if multiple life cycle mechanisms are used
